@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교사용 화면 — 유리함수 · 무리함수 그래프 탐구</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div class="teacher-bar"><b>교사용 화면</b> · 학생 진행에 영향을 주지 않아요 (이 화면은 저장하지 않아요).</div>
+  <h2>코드표</h2>
+  <section id="codes" class="codes"></section>
+  <div id="app"></div>
+</main>
+<script src="core.js"></script>
+<script src="graph.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script src="teacher.js"></script>
+<script>App.init({ teacher: true, root: document.getElementById('app') });</script>
+</body>
+</html>
